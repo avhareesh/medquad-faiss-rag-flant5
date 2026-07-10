@@ -1,0 +1,3 @@
+[console_scripts]
+rag-medquad-ask = rag_medquad.ask:main
+rag-medquad-run = rag_medquad.run_experiment:main

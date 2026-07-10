@@ -1,0 +1,11 @@
+transformers==4.49.0
+sentence-transformers==3.4.1
+sentencepiece>=0.2.0
+accelerate>=0.26.0
+faiss-cpu>=1.8.0
+kaggle>=1.6.17
+pandas>=2.0.0
+numpy>=1.24.0
+torch>=2.1.0
+tqdm>=4.66.0
+graphviz>=0.20.0
